@@ -6,6 +6,8 @@
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node.js 20+](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org/)
 [![Tests](https://img.shields.io/badge/tests-81%2F81-brightgreen.svg)](src/__tests__)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kgt24k-mcp-tool-search-87b346aa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kgt24k-mcp-tool-search-87b346aa)
+
 
 **Reduce MCP tool-definition context overhead by ~85–96%.**
 
